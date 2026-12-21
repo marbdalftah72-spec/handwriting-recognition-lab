@@ -115,3 +115,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Handwriting Recognition Lab cover](https://capsule-render.vercel.app/api?type=waving&color=0:355c7d,50:6c5b7b,100:c06c84&height=160&section=header&text=Handwriting%20Recognition%20Lab&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Handwriting Recognition Lab repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=handwriting-recognition-lab&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
