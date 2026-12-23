@@ -126,3 +126,28 @@ MIT — see [LICENSE](LICENSE).
 ![Handwriting Recognition Lab repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=handwriting-recognition-lab&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Logo, pipeline and validation
+
+<p align="center">
+  <img src="assets/logo.svg" alt="Handwriting Recognition Lab logo" width="180">
+</p>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python logo" width="28">
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub logo" width="28">
+</p>
+
+![Online handwriting pipeline: pen strokes, preprocessing, features, DTW/centroid/k-NN recognition, lexicon correction and evaluation](assets/architecture-flow.svg)
+
+- **Logo** — [`assets/logo.svg`](assets/logo.svg): the pen-stroke "H" mark,
+  drawn as sampled stroke points over ruled lines, mirroring how this lab
+  represents online handwriting.
+- **Pipeline diagram** — [`assets/architecture-flow.svg`](assets/architecture-flow.svg)
+- **Validation guide** — [docs/validation-guide.md](docs/validation-guide.md):
+  how to run the checks, how to read accuracy / precision / recall / F1 /
+  confusion matrix / CER / WER, the scope limits of synthetic-data scores,
+  and how to reproduce a run from its seed.
