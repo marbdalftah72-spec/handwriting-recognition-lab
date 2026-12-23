@@ -46,7 +46,7 @@ files or machine-learning frameworks.
 No installation or dependencies are required (Python 3.10+).
 
 ```bash
-cd project44-handwriting-recognition-lab
+cd handwriting-recognition-lab
 export PYTHONPATH=src
 
 # List built-in templates
