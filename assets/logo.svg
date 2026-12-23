@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Handwriting Recognition Lab logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12355b"/><stop offset="0.55" stop-color="#355c7d"/><stop offset="1" stop-color="#6c5b7b"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee8fa"/><stop offset="1" stop-color="#f8b195"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="592" height="592" rx="128" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="3">
+    <path d="M96 190 H544"/><path d="M96 320 H544"/><path d="M96 450 H544"/>
+  </g>
+  <path d="M170 150 C150 260 190 380 165 500" fill="none" stroke="url(#ink)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M165 330 C250 270 360 390 470 300" fill="none" stroke="url(#ink)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M475 150 C450 270 500 390 470 500" fill="none" stroke="url(#ink)" stroke-width="34" stroke-linecap="round"/>
+  <g fill="#ffffff">
+    <circle cx="170" cy="150" r="17"/><circle cx="320" cy="330" r="14"/><circle cx="475" cy="150" r="17"/><circle cx="470" cy="500" r="15"/>
+  </g>
+  <path d="M118 548 C240 512 400 578 522 538" fill="none" stroke="#f8b195" stroke-width="14" stroke-linecap="round" stroke-opacity="0.9"/>
+</svg>
