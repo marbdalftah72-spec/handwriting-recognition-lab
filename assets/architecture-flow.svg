@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Handwriting recognition pipeline">
+  <rect width="1280" height="360" rx="36" fill="#0f2233"/>
+  <text x="64" y="72" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Online handwriting pipeline</text>
+  <g font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">
+    <g><rect x="48" y="130" width="176" height="118" rx="24" fill="#355c7d"/><text x="136" y="182" fill="#fff">Pen strokes</text><text x="136" y="216" font-size="18" font-weight="400" fill="#dbeafe">points + timing</text></g>
+    <g><rect x="272" y="130" width="176" height="118" rx="24" fill="#406a8a"/><text x="360" y="182" fill="#fff">Preprocess</text><text x="360" y="216" font-size="18" font-weight="400" fill="#dbeafe">smooth · normalize</text></g>
+    <g><rect x="496" y="130" width="176" height="118" rx="24" fill="#6c5b7b"/><text x="584" y="182" fill="#fff">Features</text><text x="584" y="216" font-size="18" font-weight="400" fill="#ede9fe">geometry · direction</text></g>
+    <g><rect x="720" y="130" width="176" height="118" rx="24" fill="#8a5a72"/><text x="808" y="182" fill="#fff">Recognize</text><text x="808" y="216" font-size="18" font-weight="400" fill="#fce7f3">DTW · centroid · k-NN</text></g>
+    <g><rect x="944" y="130" width="288" height="118" rx="24" fill="#c06c84"/><text x="1088" y="182" fill="#fff">Correct + evaluate</text><text x="1088" y="216" font-size="18" font-weight="400" fill="#fff1f2">lexicon, CER/WER, reports</text></g>
+  </g>
+  <g stroke="#f8b195" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M232 189 H262"/><path d="M456 189 H486"/><path d="M680 189 H710"/><path d="M904 189 H934"/>
+  </g>
+  <text x="64" y="312" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1">Deterministic, inspectable subsystems — Python standard library only.</text>
+</svg>
